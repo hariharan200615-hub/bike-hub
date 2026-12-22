@@ -1,0 +1,167 @@
+:root { --navy: #0b0b0d; --navy2: #2a2a30; --gold: #e5252a; --cream: #f4f4f6; --ink: #1b1d24; }
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: "Segoe UI", system-ui, sans-serif; }
+body { background: var(--cream); color: var(--ink); }
+header { display: flex; justify-content: space-between; align-items: center; padding: 8px 28px; background: #000; color: #fff; position: sticky; top: 0; z-index: 5; border-bottom: 3px solid var(--gold); }
+header h1 { line-height: 0; } .brand { cursor: pointer; } .brand img { height: 64px; width: auto; display: block; }
+nav button { background: none; border: 1px solid transparent; color: #fff; font-size: 16px; margin-left: 10px; cursor: pointer; padding: 7px 16px; border-radius: 20px; }
+nav button.on, nav button:hover { border-color: var(--gold); color: var(--gold); }
+.hero { background: linear-gradient(120deg, var(--navy), var(--navy2)); color: #fff; text-align: center; padding: 48px 16px; }
+.hero h2 { font-size: 36px; color: var(--gold); margin-bottom: 8px; } .hero p { opacity: .85; }
+main { max-width: 1150px; margin: 0 auto; padding: 24px 16px; }
+.places { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.chip { border: 1px solid var(--navy2); background: #fff; color: var(--navy); padding: 7px 14px; border-radius: 20px; cursor: pointer; font-size: 14px; }
+.chip.on, .chip:hover { background: var(--navy); color: var(--gold); border-color: var(--gold); }
+.filters { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 12px; }
+input, select, textarea { padding: 10px; border: 1px solid #c9bfa6; border-radius: 8px; font-size: 15px; background: #fff; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 20px; margin-top: 12px; }
+.card { background: #fff; border-radius: 14px; padding: 12px 12px 16px; cursor: pointer; box-shadow: 0 2px 10px rgba(11,31,58,.12); transition: transform .2s, box-shadow .2s; border-top: 3px solid var(--gold); }
+.card:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(11,31,58,.22); }
+.card h3 { color: var(--navy); margin: 6px 0 2px; }
+.thumb { position: relative; border-radius: 10px; overflow: hidden; margin-bottom: 8px; }
+.bike-svg { display: block; width: 100%; height: auto; }
+.tag { position: absolute; left: 8px; top: 8px; background: var(--gold); color: #fff; font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 12px; }
+.price { color: #c4161c; font-weight: 800; font-size: 19px; margin: 6px 0; }
+.muted { color: #6b7385; font-size: 14px; }
+.btn { display: inline-block; background: var(--navy); color: var(--gold); padding: 11px 20px; border: 1px solid var(--gold); border-radius: 8px; cursor: pointer; text-decoration: none; font-size: 15px; font-weight: 600; }
+.btn:hover { background: var(--gold); color: #fff; }
+.overlay { position: fixed; inset: 0; background: rgba(8,22,42,.7); display: grid; place-items: center; padding: 16px; z-index: 10; }
+.modal { background: #fff; border-radius: 16px; padding: 20px; max-width: 440px; width: 100%; position: relative; max-height: 92vh; overflow: auto; }
+.modal h2 { color: var(--navy); margin-top: 10px; } .modal ul { margin: 12px 0 12px 18px; line-height: 1.7; }
+.close { position: absolute; right: 14px; top: 8px; z-index: 2; border: 0; color: #fff; background: var(--gold); border-radius: 50%; width: 32px; height: 32px; font-size: 22px; cursor: pointer; }
+.sell { display: grid; gap: 12px; max-width: 540px; margin: 0 auto; background: #fff; padding: 26px; border-radius: 16px; border-top: 4px solid var(--gold); box-shadow: 0 2px 12px rgba(11,31,58,.12); }
+.sell h2 { color: var(--navy); }
+footer { background: #000; color: #cfd8e6; margin-top: 40px; border-top: 3px solid var(--gold); }
+.foot { max-width: 1150px; margin: 0 auto; padding: 36px 20px 16px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 28px; }
+.foot h4 { color: var(--gold); margin-bottom: 10px; letter-spacing: .5px; }
+.foot a { display: block; cursor: pointer; margin-bottom: 7px; font-size: 14px; } .foot a:hover { color: var(--gold); }
+.foot small { display: block; color: #8fa0b8; } .foot p { font-size: 14px; margin-bottom: 6px; }
+.copy { text-align: center; padding: 14px; border-top: 1px solid #1f3a60; font-size: 13px; color: #8fa0b8; }
+.imgwrap { position: relative; border-radius: 10px; overflow: hidden; margin-bottom: 8px; }
+.place { color: var(--navy2); font-size: 14px; font-weight: 600; }
+.photo { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: #eef1f5; }
+.heart { position: absolute; right: 8px; top: 8px; width: 34px; height: 34px; border-radius: 50%; border: 0; background: rgba(11,31,58,.8); color: var(--gold); font-size: 20px; cursor: pointer; }
+.heart.on { background: var(--gold); color: #fff; }
+.emi { background: var(--cream); border: 1px solid #e4d9b8; border-radius: 10px; padding: 12px; margin: 14px 0; }
+.emi h4 { color: var(--navy); margin-bottom: 4px; }
+.emirow { display: flex; gap: 10px; align-items: center; margin: 8px 0; }
+.emirow input { width: 70px; padding: 6px; }
+.actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.btn.wa { background: #1faa59; border-color: #1faa59; color: #fff; }
+.preview { max-width: 100%; max-height: 180px; border-radius: 10px; object-fit: contain; }
+.rarebadge { position: absolute; left: 8px; bottom: 8px; background: linear-gradient(90deg, #e5252a, #8f1013); color: #fff; font-size: 11px; font-weight: 800; letter-spacing: 1px; padding: 4px 10px; border-radius: 12px; border: 1px solid var(--gold); }
+.cmp { display: flex; gap: 6px; align-items: center; margin-top: 8px; font-size: 14px; color: var(--navy2); }
+.cmpbar { position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); background: var(--navy); color: var(--gold); padding: 10px 16px; border-radius: 30px; display: flex; gap: 12px; align-items: center; z-index: 8; box-shadow: 0 6px 20px rgba(0,0,0,.35); }
+.btn:disabled { opacity: .45; cursor: not-allowed; }
+.modal.wide { max-width: 860px; }
+.tablewrap { overflow-x: auto; }
+.cmptable { width: 100%; border-collapse: collapse; margin-top: 10px; min-width: 520px; }
+.cmptable th, .cmptable td { border: 1px solid #e4d9b8; padding: 8px; text-align: left; font-size: 14px; vertical-align: top; }
+.cmptable th { color: var(--navy); width: 30%; } .cmptable td:first-child { font-weight: 700; background: var(--cream); }
+.trust { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; max-width: 1150px; margin: -24px auto 0; padding: 0 16px; position: relative; }
+.trust div { background: #fff; border-radius: 12px; padding: 14px; box-shadow: 0 4px 14px rgba(11,31,58,.15); border-bottom: 3px solid var(--gold); }
+.trust b { display: block; color: var(--navy); } .trust span { color: #6b7385; font-size: 13px; }
+.mylist { margin-top: 18px; } .myrow { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid #eee; }
+.emipage h2 { color: var(--navy); margin: 14px 0; }
+.emipage h3 { color: var(--navy); margin-bottom: 8px; }
+.emigrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; margin-bottom: 18px; align-items: start; }
+.emigrid label { display: grid; gap: 6px; color: var(--navy2); font-size: 14px; }
+.stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 18px; }
+.stats div { background: var(--navy); color: #cfd8e6; border-radius: 12px; padding: 14px; border-bottom: 3px solid var(--gold); }
+.stats span { display: block; font-size: 13px; } .stats b { color: var(--gold); font-size: 20px; }
+.applyform { display: grid; gap: 10px; }
+.info { margin: 0 0 14px 18px; line-height: 1.8; font-size: 14px; }
+.schedule { max-height: 340px; overflow: auto; }
+.btn + .emi, .modal > .btn { margin-bottom: 4px; }
+
+/* ---- Cart ---- */
+nav button.cartnav { position: relative; }
+.badge { display: inline-block; min-width: 20px; height: 20px; line-height: 20px; margin-left: 6px; padding: 0 6px; border-radius: 10px; background: var(--gold); color: #fff; font-size: 12px; font-weight: 800; text-align: center; }
+.cartbtn { width: 100%; margin-top: 10px; padding: 9px 14px; }
+.cartbtn.in { background: var(--gold); color: #fff; }
+.actions .cartbtn { width: auto; margin-top: 0; }
+.cartpage h2 { color: var(--navy); margin: 14px 0; }
+.cartpage h3 { color: var(--navy); }
+.cartlist { max-width: none; margin: 0; }
+.cartrow { display: grid; grid-template-columns: 120px 1fr auto; gap: 14px; align-items: center; padding-bottom: 12px; border-bottom: 1px solid #eee; }
+.cartthumb { border-radius: 10px; overflow: hidden; cursor: pointer; }
+.cartinfo h3 { margin-bottom: 2px; }
+.cartempty { text-align: center; justify-items: center; }
+.linkbtn { background: none; border: 0; color: #b3261e; cursor: pointer; font-size: 14px; justify-self: start; text-decoration: underline; }
+@media (max-width: 560px) {
+  header { padding: 12px 14px; flex-wrap: wrap; gap: 8px; }
+  nav button { margin-left: 4px; padding: 6px 11px; font-size: 14px; }
+  .cartrow { grid-template-columns: 90px 1fr; } .cartrow > .btn { grid-column: 1 / -1; }
+}
+
+/* ---- New hero & features ---- */
+.herobig { text-align: left; padding: 56px 24px 60px; display: grid; gap: 22px; justify-items: center; background: linear-gradient(120deg, rgba(0,0,0,.92), rgba(42,42,48,.88)), repeating-linear-gradient(45deg, #111 0 12px, #181818 12px 24px); }
+.herotext { max-width: 760px; text-align: center; }
+.herotext h2 { font-size: 44px; line-height: 1.1; color: #fff; } .herotext h2 em { color: var(--gold); font-style: normal; display: block; }
+.herotext p { margin: 12px 0 18px; }
+.herotag { display: inline-block; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; border: 1px solid var(--gold); color: var(--gold); padding: 4px 12px; border-radius: 14px; margin-bottom: 14px; }
+.herobtns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.btn.solid { background: var(--gold); color: #fff; } .btn.solid:hover { background: #b81c20; }
+.herosearch { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; background: rgba(255,255,255,.1); padding: 14px; border-radius: 14px; width: 100%; max-width: 900px; }
+.herosearch input { flex: 1 1 220px; }
+.herostats { display: flex; gap: 34px; flex-wrap: wrap; justify-content: center; }
+.herostats div { text-align: center; } .herostats b { display: block; font-size: 26px; color: var(--gold); } .herostats span { font-size: 13px; opacity: .8; }
+.strip { margin-bottom: 22px; } .strip h3 { color: var(--navy); margin-bottom: 10px; }
+.striprow { display: flex; gap: 14px; overflow-x: auto; padding-bottom: 8px; }
+.stripcard { flex: 0 0 190px; background: #fff; border-radius: 12px; padding: 8px; cursor: pointer; box-shadow: 0 2px 10px rgba(11,31,58,.12); border-top: 3px solid var(--gold); display: grid; gap: 4px; }
+.stripcard b { font-size: 14px; color: var(--navy); }
+.reviewgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
+.review { background: #fff; border-radius: 12px; padding: 16px; box-shadow: 0 2px 10px rgba(11,31,58,.12); border-bottom: 3px solid var(--gold); }
+.review p { margin: 8px 0; font-size: 14px; line-height: 1.5; } .stars { color: var(--gold); letter-spacing: 2px; }
+@media (max-width: 560px) { .herotext h2 { font-size: 30px; } }
+
+/* ---- Photo hero (reference style) ---- */
+.herophoto { text-align: left; padding: 0; min-height: 460px; display: flex; align-items: center; background: linear-gradient(90deg, rgba(0,0,0,.92) 0%, rgba(0,0,0,.75) 45%, rgba(0,0,0,.15) 100%), url(/bikes/duke390.jpg) right center / cover no-repeat; }
+.herocontent { max-width: 1150px; width: 100%; margin: 0 auto; padding: 40px 24px; }
+.herocontent h2 { font-size: 46px; line-height: 1.12; color: #fff; letter-spacing: 1px; margin: 6px 0 14px; } .herocontent h2 em { color: var(--gold); font-style: normal; }
+.herocontent p { max-width: 520px; margin-bottom: 22px; line-height: 1.6; }
+.searchstrip { background: #0b0b0d; display: flex; flex-wrap: wrap; gap: 14px; align-items: end; justify-content: center; padding: 22px 24px; border-bottom: 3px solid var(--gold); }
+.sfield { display: grid; gap: 5px; color: #cfd2d8; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; flex: 1 1 150px; max-width: 220px; }
+.sfield input, .sfield select { background: #1b1b20; color: #fff; border: 1px solid #333; border-radius: 4px; }
+.searchstrip .btn { border-radius: 4px; padding: 11px 28px; }
+.invtypes { margin-top: 10px; } .invtypes h3 { font-size: 28px; margin: 6px 0 16px; letter-spacing: 1px; }
+.invgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+.invtile { position: relative; height: 240px; border-radius: 6px; overflow: hidden; cursor: pointer; background: #111; }
+.invtile img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s; } .invtile:hover img { transform: scale(1.07); }
+.invlabel { position: absolute; left: 0; right: 0; bottom: 0; padding: 30px 14px 12px; background: linear-gradient(transparent, rgba(0,0,0,.9)); color: #fff; display: grid; }
+.invlabel b { font-size: 18px; text-transform: uppercase; letter-spacing: 1px; } .invlabel span { color: var(--gold); font-size: 13px; }
+@media (max-width: 560px) { .herocontent h2 { font-size: 30px; } .herophoto { min-height: 380px; } }
+.herophoto { background: linear-gradient(90deg, #0b0b0d 0%, #0b0b0d 38%, rgba(11,11,13,.6) 55%, rgba(11,11,13,0) 80%), url(/bikes/duke390.jpg) right center / auto 100% no-repeat #0b0b0d; }
+.trust { margin-top: 22px; }
+.searchstrip .sfield input { width: 100%; }
+.herophoto { background: linear-gradient(90deg, #0b0b0d 0%, #0b0b0d 68%, rgba(11,11,13,.55) 80%, rgba(11,11,13,0) 100%), url(/bikes/duke390.jpg) right center / auto 100% no-repeat #0b0b0d; }
+
+/* ---- Sunset hero image (Buy page) ---- */
+.herophoto {
+  min-height: 520px;
+  background:
+    linear-gradient(90deg, rgba(8,8,10,.88) 0%, rgba(8,8,10,.62) 34%, rgba(8,8,10,.12) 60%, rgba(8,8,10,0) 100%),
+    url(/hero.jpg) 70% center / cover no-repeat #0b0b0d;
+}
+.herophoto .herocontent h2 { text-shadow: 0 2px 14px rgba(0,0,0,.55); }
+.herophoto .herocontent p { text-shadow: 0 1px 8px rgba(0,0,0,.6); }
+.heropoints { list-style: none; display: flex; gap: 18px; flex-wrap: wrap; margin: 0 0 22px; padding: 0; font-weight: 600; }
+.heropoints li { color: #ffb347; }
+@media (max-width: 700px) {
+  .herophoto { min-height: 460px; background: linear-gradient(180deg, rgba(8,8,10,.8), rgba(8,8,10,.55)), url(/hero.jpg) 75% center / cover no-repeat #0b0b0d; }
+}
+
+/* ---- Per-page hero photos (bike on the right, fading into black) ---- */
+.hero-sell, .hero-value, .hero-cart, .hero-emi { min-height: 400px; }
+.hero-sell  { --accent: #ff7a1a; background: linear-gradient(90deg, #0b0b0d 0%, #0b0b0d 45%, rgba(11,11,13,.6) 62%, rgba(11,11,13,0) 85%), url(/hero-sell.jpg) right center / auto 100% no-repeat #0b0b0d; }
+.hero-value { --accent: #29b6f6; background: linear-gradient(90deg, #0b0b0d 0%, #0b0b0d 45%, rgba(11,11,13,.6) 62%, rgba(11,11,13,0) 85%), url(/hero-valuation.jpg) right center / auto 100% no-repeat #0b0b0d; }
+.hero-cart  { --accent: #66bb6a; background: linear-gradient(90deg, #0b0b0d 0%, #0b0b0d 45%, rgba(11,11,13,.6) 62%, rgba(11,11,13,0) 85%), url(/hero-cart.jpg) right center / auto 100% no-repeat #0b0b0d; }
+.hero-emi   { --accent: #ffca28; background: linear-gradient(90deg, #0b0b0d 0%, #0b0b0d 45%, rgba(11,11,13,.6) 62%, rgba(11,11,13,0) 85%), url(/bikes/pulsar220.jpg) right center / auto 100% no-repeat #0b0b0d; }
+.hero-sell .herocontent h2 em, .hero-value .herocontent h2 em, .hero-cart .herocontent h2 em, .hero-emi .herocontent h2 em,
+.hero-sell .heropoints li, .hero-value .heropoints li, .hero-cart .heropoints li, .hero-emi .heropoints li { color: var(--accent); }
+.hero-sell .herotag, .hero-value .herotag, .hero-cart .herotag, .hero-emi .herotag { border-color: var(--accent); color: var(--accent); }
+@media (max-width: 700px) {
+  .hero-sell, .hero-value, .hero-cart, .hero-emi { min-height: 420px; background-position: center, 85% center; background-size: auto, cover; }
+  .hero-sell, .hero-value, .hero-cart, .hero-emi { background-image: linear-gradient(180deg, rgba(8,8,10,.85), rgba(8,8,10,.7)), var(--img); }
+  .hero-sell { --img: url(/hero-sell.jpg); } .hero-value { --img: url(/hero-valuation.jpg); }
+  .hero-cart { --img: url(/hero-cart.jpg); } .hero-emi { --img: url(/bikes/pulsar220.jpg); }
+}
